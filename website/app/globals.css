@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; --bg: #f7f9fc; --text: #101a2e; --link: #0b3d91; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d1526; --text: #e8eefb; --link: #9dbcff; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1.05rem/1.6 system-ui, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem; }
+h1 { line-height: 1.15; font-size: 2.4rem; }
+a { color: var(--link); }

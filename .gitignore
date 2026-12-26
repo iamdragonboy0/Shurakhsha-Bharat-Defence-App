@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+keystore.properties
+node_modules/
+.next/
+next-env.d.ts
+.env*
